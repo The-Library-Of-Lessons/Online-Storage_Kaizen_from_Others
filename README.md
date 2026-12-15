@@ -1,1 +1,0 @@
-# Online-Storage_Kaizen_from_Others
